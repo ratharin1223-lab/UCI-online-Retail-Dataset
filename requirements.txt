@@ -1,0 +1,15 @@
+pandas
+numpy
+matplotlib
+scikit-learn
+seaborn
+statsmodels
+fbprophet==1.0
+jupyter
+sqlalchemy
+psycopg2-binary
+plotly
+scipy
+xlrd
+openpyxl
+nbformat
